@@ -1,0 +1,293 @@
+<html>
+<body>
+<pre>
+<h1>�Vision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.40.0.0
+Copyright (C) 2024 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 Thomas, 1, LIC=32B1Q-NJZG3-56KQ2-9LSE4-67JG1-1ERPM
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.40.0.3
+Toolchain Path:  D:\Program Files\Keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.40.0.3
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      CMSIS_AGDI.dll V1.33.18.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\ked.uvprojx
+Project File Date:  03/29/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\Program Files\Keil5\ARM\ARMCC\Bin'
+Build target 'ked'
+compiling croutine.c...
+compiling heap_4.c...
+compiling list.c...
+assembling startup_stm32f103xb.s...
+compiling timers.c...
+compiling stream_buffer.c...
+compiling event_groups.c...
+compiling queue.c...
+compiling MqttKit.c...
+..\USER\MqttKit.c(198): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "const char *"
+  		if(strstr((int8 *)msgPtr + 2, 
+MD_TOPIC_PREFIX) != NULL)	//��������������
+..\USER\MqttKit.c(238): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  	int16 len = 0, devid_len = strlen(devid);
+..\USER\MqttKit.c(255): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		will_topic_len = strlen(will_topic);
+..\USER\MqttKit.c(256): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		total_len += 4 + will_topic_len + strlen(will_msg);
+..\USER\MqttKit.c(291): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  	total_len += strlen(user) + strlen(password) + 4;
+..\USER\MqttKit.c(291): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  	total_len += strlen(user) + strlen(password) + 4;
+..\USER\MqttKit.c(341): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  	strncat((int8 *)mqttPacket->_data + mqttPacket->_len, devid, devid_len);
+..\USER\MqttKit.c(341): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *restrict"
+  	strncat((int8 *)mqttPacket->_data + mqttPacket->_len, devid, devid_len);
+..\USER\MqttKit.c(352): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		mLen = strlen(will_topic);
+..\USER\MqttKit.c(355): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, will_topic, mLen);
+..\USER\MqttKit.c(355): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, will_topic, mLen);
+..\USER\MqttKit.c(358): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		mLen = strlen(will_msg);
+..\USER\MqttKit.c(361): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, will_msg, mLen);
+..\USER\MqttKit.c(361): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, will_msg, mLen);
+..\USER\MqttKit.c(368): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		unsigned short user_len = strlen(user);
+..\USER\MqttKit.c(372): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, user, user_len);
+..\USER\MqttKit.c(372): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, user, user_len);
+..\USER\MqttKit.c(379): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		unsigned short psw_len = strlen(password);
+..\USER\MqttKit.c(383): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, password, psw_len);
+..\USER\MqttKit.c(383): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, password, psw_len);
+..\USER\MqttKit.c(468): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "const int8 *"
+  	if(MQTT_PacketPublish(
+QTT_PUBLISH_ID, topic_buf, 
+ULL, send_len + 0, MQTT_QOS_LEVEL1, 0, 1, mqttPacket) == 0)
+..\USER\MqttKit.c(504): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  	bin_head = (int8 *)
+QTT_MallocBuffer(13 + strlen(name));
+..\USER\MqttKit.c(508): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  	sprintf(bin_head, "{\"ds_id\":\"%s\"}", name);
+..\USER\MqttKit.c(510): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "const char *"
+  	bin_head_len = strlen(bin_head);
+..\USER\MqttKit.c(559): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "const char *"
+  	int8 *dataPtr = strchr((int8 *)rev_data + 6, '/');	//��6������ͷ��Ϣ
+..\USER\MqttKit.c(559): warning:  #144-D: a value of type "char *" cannot be used to initialize an entity of type "int8 *"
+  	int8 *dataPtr = strchr((int8 *)rev_data + 6, '/');	//��6������ͷ��Ϣ
+..\USER\MqttKit.c(608): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  	uint16 cmdid_len = strlen(cmdid);
+..\USER\MqttKit.c(609): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  	uint16 req_len = strlen(req);
+..\USER\MqttKit.c(618): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  	strncat(payload, cmdid, cmdid_len);
+..\USER\MqttKit.c(618): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *restrict"
+  	strncat(payload, cmdid, cmdid_len);
+..\USER\MqttKit.c(620): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  	if(MQTT_PacketPublish(
+QTT_PUBLISH_ID, payload, req, strlen(req), MQTT_QOS_LEVEL0, 0, 1, mqttPacket) == 0)
+..\USER\MqttKit.c(662): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		topic_len += strlen(topics[i]);
+..\USER\MqttKit.c(697): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		topic_len = strlen(topics[i]);
+..\USER\MqttKit.c(701): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, topics[i], topic_len);
+..\USER\MqttKit.c(701): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, topics[i], topic_len);
+..\USER\MqttKit.c(785): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		topic_len += strlen(topics[i]);
+..\USER\MqttKit.c(820): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *"
+  		topic_len = strlen(topics[i]);
+..\USER\MqttKit.c(824): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, topics[i], topic_len);
+..\USER\MqttKit.c(824): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *restrict"
+  		strncat((int8 *)mqttPacket->_data + mqttPacket->_len, topics[i], topic_len);
+..\USER\MqttKit.c(988): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "char *restrict"
+  	strncat((int8 *)mqttPacket->_data + mqttPacket->_len, topic, topic_len);
+..\USER\MqttKit.c(988): warning:  #167-D: argument of type "const int8 *" is incompatible with parameter of type "const char *restrict"
+  	strncat((int8 *)mqttPacket->_data + mqttPacket->_len, topic, topic_len);
+..\USER\MqttKit.c(1048): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "const char *"
+  	if(strstr((int8 *)msgPtr + 2, 
+MD_TOPIC_PREFIX) != NULL)	//��������������
+..\USER\MqttKit.c(1112): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "const char *"
+  	if(strchr((int8 *)topic, '+') || strchr((int8 *)topic, '#'))
+..\USER\MqttKit.c(1112): warning:  #167-D: argument of type "int8 *" is incompatible with parameter of type "const char *"
+  	if(strchr((int8 *)topic, '+') || strchr((int8 *)topic, '#'))
+..\USER\MqttKit.c: 44 warnings, 0 errors
+compiling tasks.c...
+compiling port.c...
+compiling esp8266.c...
+compiling onenet.c...
+..\USER\Common.h(4): error:  #130: expected a "{"
+  typedef unsigned char   uint1;   // ��������������� _Bool
+D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stdlib.h(561): error:  #757: variable "div_t"  is not a type name
+  extern 
+ARMABI_PURE div_t div(int /*numer*/, int /*denom*/);
+..\USER\mqttkit.h(32): error:  #20: identifier "uint8" is undefined
+  	uint8	*_data;		//Э������
+..\USER\mqttkit.h(34): error:  #20: identifier "uint32" is undefined
+  	uint32	_len;		//д������������
+..\USER\mqttkit.h(36): error:  #20: identifier "uint32" is undefined
+  	uint32	_size;		//��������С
+..\USER\mqttkit.h(38): error:  #20: identifier "uint8" is undefined
+  	uint8	_memFlag;	//����ʹ����������0-δ����	1-ʹ������̬����		2-ʹ������������
+..\USER\mqttkit.h(108): error:  #20: identifier "uint8" is undefined
+  uint8 MQTT_UnPacketRecv(uint8 *dataPtr);
+..\USER\mqttkit.h(108): error:  #20: identifier "uint8" is undefined
+  uint8 MQTT_UnPacketRecv(uint8 *dataPtr);
+..\USER\mqttkit.h(111): error:  #20: identifier "uint8" is undefined
+  uint8 MQTT_PacketConnect(const int8 *user, const int8 *password, const int8 *devid,
+..\USER\mqttkit.h(111): error:  #20: identifier "int8" is undefined
+  uint8 MQTT_PacketConnect(const int8 *user, const int8 *password, const int8 *devid,
+..\USER\mqttkit.h(111): error:  #20: identifier "int8" is undefined
+  uint8 MQTT_PacketConnect(const int8 *user, const int8 *password, const int8 *devid,
+..\USER\mqttkit.h(111): error:  #20: identifier "int8" is undefined
+  uint8 MQTT_PacketConnect(const int8 *user, const int8 *password, const int8 *devid,
+..\USER\mqttkit.h(112): error:  #20: identifier "uint16" is undefined
+  						uint16 cTime, uint1 clean_session, uint1 qos,
+..\USER\mqttkit.h(112): error:  #20: identifier "uint1" is undefined
+  						uint16 cTime, uint1 clean_session, uint1 qos,
+..\USER\mqttkit.h(112): error:  #20: identifier "uint1" is undefined
+  						uint16 cTime, uint1 clean_session, uint1 qos,
+..\USER\mqttkit.h(113): error:  #20: identifier "int8" is undefined
+  						const int8 *will_topic, const int8 *will_msg, int32 will_retain,
+..\USER\mqttkit.h(113): error:  #20: identifier "int8" is undefined
+  						const int8 *will_topic, const int8 *will_msg, int32 will_retain,
+..\USER\mqttkit.h(113): error:  #20: identifier "int32" is undefined
+  						const int8 *will_topic, const int8 *will_msg, int32 will_retain,
+..\USER\mqttkit.h(117): error:  #20: identifier "uint1" is undefined
+  uint1 MQTT_PacketDisConnect(MQTT_PACKET_STRUCTURE *mqttPacket);
+..\USER\mqttkit.h(120): error:  #20: identifier "uint8" is undefined
+  uint8 MQTT_UnPacketConnectAck(uint8 *rev_data);
+..\USER\mqttkit.h(120): error:  #20: identifier "uint8" is undefined
+  uint8 MQTT_UnPacketConnectAck(uint8 *rev_data);
+..\USER\mqttkit.h(123): error:  #20: identifier "uint1" is undefined
+  uint1 MQTT_PacketSaveData(const int8 *pro_id, const char *dev_name,
+..\USER\mqttkit.h(123): error:  #20: identifier "int8" is undefined
+  uint1 MQTT_PacketSaveData(const int8 *pro_id, const char *dev_name,
+..\USER\mqttkit.h(124): error:  #20: identifier "int16" is undefined
+  								int16 send_len, int8 *type_bin_head, MQTT_PACKET_STRUCTURE *mqttPacket);
+..\USER\mqttkit.h(124): error:  #20: identifier "int8" is undefined
+  								int16 send_len, int8 *type_bin_head, MQTT_PACKET_STRUCTURE *mqttPacket);
+..\USER\mqttkit.h(127): error:  #20: identifier "uint1" is undefined
+  uint1 MQTT_PacketSaveBinData(const int8 *name, int16 file_len, MQTT_PACKET_STRUCTURE *mqttPacket);
+..\USER\mqttkit.h(127): error:  #20: identifier "int8" is undefined
+  uint1 MQTT_PacketSaveBinData(const int8 *name, int16 file_len, MQTT_PACKET_STRUCTURE *mqttPacket);
+..\USER\mqttkit.h(127): error:  #20: identifier "int16" is undefined
+  uint1 MQTT_PacketSaveBinData(const int8 *name, int16 file_len, MQTT_PACKET_STRUCTURE *mqttPacket);
+..\USER\mqttkit.h(130): error:  #20: identifier "uint8" is undefined
+  uint8 MQTT_UnPacketCmd(uint8 *rev_data, int8 **cmdid, int8 **req, uint16 *req_len);
+..\USER\mqttkit.h(130): error:  #20: identifier "uint8" is undefined
+  uint8 MQTT_UnPacketCmd(uint8 *rev_data, int8 **cmdid, int8 **req, uint16 *req_len);
+..\USER\onenet.c: 0 warnings, 30 errors
+compiling stm32f1xx_it.c...
+compiling main.c...
+../Core/Src/main.c(105): warning:  #223-D: function "ESP8266_StartReceive" declared implicitly
+    ESP8266_StartReceive();
+../Core/Src/main.c: 1 warning, 0 errors
+compiling user_task.c...
+..\USER\OLED.h(13): warning:  #1295-D: Deprecated declaration OLED_Init - give arg types
+  void OLED_Init();
+..\USER\OLED.h(14): warning:  #1295-D: Deprecated declaration OLED_DisPlay_On - give arg types
+  void OLED_DisPlay_On();
+..\USER\OLED.h(15): warning:  #1295-D: Deprecated declaration OLED_DisPlay_Off - give arg types
+  void OLED_DisPlay_Off();
+..\USER\OLED.h(17): warning:  #1295-D: Deprecated declaration OLED_NewFrame - give arg types
+  void OLED_NewFrame();
+..\USER\OLED.h(18): warning:  #1295-D: Deprecated declaration OLED_ShowFrame - give arg types
+  void OLED_ShowFrame();
+..\USER\OLED.h(35): warning:  #1-D: last line of file ends without a newline
+  #endif // __OLED_H__
+../Core/Inc/usart.h(35): error:  #130: expected a "{"
+  extern UART_HandleTypeDef huart1;
+..\USER\user_task.c(27): warning:  #12-D: parsing restarts here after previous syntax error
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(27): warning:  #174-D: expression has no effect
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(27): warning:  #174-D: expression has no effect
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(27): warning:  #174-D: expression has no effect
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(27): warning:  #174-D: expression has no effect
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(27): warning:  #174-D: expression has no effect
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(27): warning:  #174-D: expression has no effect
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(27): warning:  #174-D: expression has no effect
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(27): warning:  #174-D: expression has no effect
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(27): error:  #65: expected a ";"
+  const static uint8_t send[8] ={0x00,0x03,0x00,0x00,0x00,0x08,0x45,0xDD };
+..\USER\user_task.c(39): error:  #20: identifier "water_pump" is undefined
+  	sprintf(numStr, "%d", water_pump);//������������
+..\USER\user_task.c(44): error:  #20: identifier "myQueue02Handle" is undefined
+  	osMessageQueueGet(myQueue02Handle, get, NULL, osWaitForever);
+..\USER\user_task.c(141): error:  #20: identifier "waterHandle" is undefined
+  		osEventFlagsSet(waterHandle,(1<<0)|(1<<1));
+..\USER\user_task.c(147): error:  #20: identifier "waterHandle" is undefined
+  		osEventFlagsSet(waterHandle,(1<<2)|(1<<3));
+..\USER\user_task.c(164): error:  #20: identifier "huart3" is undefined
+    	HAL_UART_Transmit(&huart3,send,sizeof(send),8);
+..\USER\user_task.c(164): error:  #20: identifier "send" is undefined
+    	HAL_UART_Transmit(&huart3,send,sizeof(send),8);
+..\USER\user_task.c(173): error:  #20: identifier "myQueue02Handle" is undefined
+  	osMessageQueuePut(myQueue02Handle, recved, 0, 0);
+..\USER\user_task.c(188): error:  #20: identifier "waterHandle" is undefined
+  	event_get = osEventFlagsWait(waterHandle,1<<1,osFlagsWaitAny,0);
+..\USER\user_task.c(195): error:  #20: identifier "htim3" is undefined
+  				HAL_TIM_PWM_Start(&htim3,TIM_CHANNEL_1);
+..\USER\user_task.c(198): error:  #20: identifier "htim1" is undefined
+  				HAL_TIM_PWM_Start(&htim1,TIM_CHANNEL_1);
+..\USER\user_task.c(229): error:  #165: too few arguments in function call
+  	JsonValue(PUBLIS_BUF,1,2,3,4);
+..\USER\user_task.c: 15 warnings, 13 errors
+compiling freertos.c...
+compiling cmsis_os2.c...
+"ked\ked.axf" - 43 Error(s), 60 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.1.0.pack
+                ARM::CMSIS@6.1.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.1.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil::STM32F1xx_DFP@2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_ked
+  D:/Program Files/Keil5/ARM/PACK/ARM/CMSIS/6.1.0/CMSIS/Core/Include
+  D:/Program Files/Keil5/ARM/PACK/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@6.1.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Target not created.
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>

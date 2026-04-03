@@ -1,0 +1,46 @@
+--cpu Cortex-M3 --library_type=microlib --scatter c:/Users/Thomas/Desktop/物联网/ked/MDK-ARM/build/ked/ked.sct --strict --summary_stderr --info summarysizes --map --xref --callgraph --symbols --info sizes --info totals --info unused --info veneers
+--list .\build\ked\ked.map
+.\build\ked\.obj\__\Core\Src\dma.o
+.\build\ked\.obj\__\Core\Src\freertos.o
+.\build\ked\.obj\__\Core\Src\gpio.o
+.\build\ked\.obj\__\Core\Src\i2c.o
+.\build\ked\.obj\__\Core\Src\main.o
+.\build\ked\.obj\__\Core\Src\stm32f1xx_hal_msp.o
+.\build\ked\.obj\__\Core\Src\stm32f1xx_hal_timebase_tim.o
+.\build\ked\.obj\__\Core\Src\stm32f1xx_it.o
+.\build\ked\.obj\__\Core\Src\system_stm32f1xx.o
+.\build\ked\.obj\__\Core\Src\tim.o
+.\build\ked\.obj\__\Core\Src\usart.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_cortex.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_dma.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_exti.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash_ex.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio_ex.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_i2c.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc_ex.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_tim.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_tim_ex.o
+.\build\ked\.obj\__\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_uart.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\croutine.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\event_groups.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\list.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\portable\MemMang\heap_4.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM3\port.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\stream_buffer.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\tasks.o
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\timers.o
+.\build\ked\.obj\__\USER\MqttKit.o
+.\build\ked\.obj\__\USER\cJSON.o
+.\build\ked\.obj\__\USER\esp8266.o
+.\build\ked\.obj\__\USER\font.o
+.\build\ked\.obj\__\USER\oled.o
+.\build\ked\.obj\__\USER\onenet.o
+.\build\ked\.obj\__\USER\user_task.o
+.\build\ked\.obj\startup_stm32f103xb.o -o .\build\ked\ked.axf

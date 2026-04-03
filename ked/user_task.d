@@ -1,0 +1,51 @@
+ked\user_task.o: ..\USER\user_task.c
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+ked\user_task.o: ../Core/Inc/stm32f1xx_hal_conf.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
+ked\user_task.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
+ked\user_task.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
+ked\user_task.o: ../Drivers/CMSIS/Include/core_cm3.h
+ked\user_task.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+ked\user_task.o: ../Drivers/CMSIS/Include/cmsis_version.h
+ked\user_task.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+ked\user_task.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+ked\user_task.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+ked\user_task.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_i2c.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
+ked\user_task.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
+ked\user_task.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stdio.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/freertos.h
+ked\user_task.o: ../Core/Inc/FreeRTOSConfig.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+ked\user_task.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
+ked\user_task.o: ../Core/Inc/i2c.h
+ked\user_task.o: ../Core/Inc/main.h
+ked\user_task.o: ..\USER\OLED.h
+ked\user_task.o: ..\USER\font.h
+ked\user_task.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\string.h
+ked\user_task.o: ..\USER\esp8266.h
+ked\user_task.o: ..\USER\onenet.h
+ked\user_task.o: ../Core/Inc/usart.h

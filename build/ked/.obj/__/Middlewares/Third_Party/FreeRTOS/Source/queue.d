@@ -1,0 +1,11 @@
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: .\..\Middlewares\Third_Party\FreeRTOS\Source\queue.c
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Core/Inc/FreeRTOSConfig.h
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+.\build\ked\.obj\__\Middlewares\Third_Party\FreeRTOS\Source\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

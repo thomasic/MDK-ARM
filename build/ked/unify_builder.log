@@ -1,0 +1,1361 @@
+[2026-03-31 15:22:08]	[info] incremental build: 44 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\dma.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\gpio.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\i2c.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\main.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\stm32f1xx_hal_msp.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\stm32f1xx_hal_timebase_tim.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\stm32f1xx_it.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\system_stm32f1xx.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\tim.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\usart.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_cortex.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_dma.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_exti.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash_ex.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio_ex.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_i2c.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc_ex.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_tim.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_tim_ex.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_uart.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\croutine.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\event_groups.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\list.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\portable\MemMang\heap_4.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM3\port.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\queue.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\stream_buffer.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\tasks.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\timers.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\USER\MqttKit.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\USER\cJSON.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\USER\esp8266.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\USER\font.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\USER\oled.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': object (.o) file not exist
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': object (.o) file not exist
+
+[2026-03-31 15:22:10]	[done]
+	build successfully !
+
+[2026-03-31 15:24:51]	[done]
+	build successfully !
+
+[2026-03-31 15:26:51]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 15:26:52]	[done]
+	build successfully !
+
+[2026-03-31 15:27:44]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 15:27:45]	[done]
+	build successfully !
+
+[2026-03-31 15:29:08]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 15:29:09]	[done]
+	build successfully !
+
+[2026-03-31 15:30:53]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:30:54]	[done]
+	build successfully !
+
+[2026-03-31 15:31:19]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:31:20]	[done]
+	build successfully !
+
+[2026-03-31 15:31:44]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:31:45]	[done]
+	build successfully !
+
+[2026-03-31 15:34:30]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\MqttKit.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:34:31]	[done]
+	build successfully !
+
+[2026-03-31 15:36:09]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:36:10]	[done]
+	build successfully !
+
+[2026-03-31 15:37:12]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:37:13]	[done]
+	build successfully !
+
+[2026-03-31 15:38:47]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:38:48]	[done]
+	build successfully !
+
+[2026-03-31 15:39:30]	[done]
+	build successfully !
+
+[2026-03-31 15:46:11]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:46:11]	[done]
+	build successfully !
+
+[2026-03-31 15:47:55]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:47:56]	[done]
+	build successfully !
+
+[2026-03-31 15:51:13]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:51:14]	[done]
+	build successfully !
+
+[2026-03-31 15:52:36]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:52:37]	[done]
+	build successfully !
+
+[2026-03-31 15:58:20]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:58:20]	[done]
+	build successfully !
+
+[2026-03-31 15:59:18]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 15:59:19]	[done]
+	build successfully !
+
+[2026-03-31 16:00:05]	[done]
+	build successfully !
+
+[2026-03-31 16:03:48]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 16:03:49]	[done]
+	build successfully !
+
+[2026-03-31 16:05:24]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 16:05:24]	[done]
+	build successfully !
+
+[2026-03-31 16:06:21]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 16:06:22]	[done]
+	build successfully !
+
+[2026-03-31 21:18:13]	[info] incremental build: 5 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\main.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\tim.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-03-31 21:18:14]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\Core\Src\main.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\Core\Src\main.o --no_depend_system_headers --depend .\build\ked\.obj\__\Core\Src\main.d .\..\Core\Src\main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\main.c", line 102: Error:  #20: identifier "htim2" is undefined
+    HAL_TIM_Base_Start_IT(&htim2);
+                           ^
+.\..\Core\Src\main.c: 0 warnings, 1 error
+
+[2026-03-31 21:20:36]	[info] incremental build: 5 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\main.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\tim.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-03-31 21:20:36]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\Core\Src\main.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\Core\Src\main.o --no_depend_system_headers --depend .\build\ked\.obj\__\Core\Src\main.d .\..\Core\Src\main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\main.c", line 102: Error:  #20: identifier "htim2" is undefined
+    HAL_TIM_Base_Start_IT(&htim2);
+                           ^
+.\..\Core\Src\main.c: 0 warnings, 1 error
+
+[2026-03-31 21:20:57]	[info] incremental build: 5 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\main.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\tim.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-03-31 21:20:58]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\Core\Src\main.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\Core\Src\main.o --no_depend_system_headers --depend .\build\ked\.obj\__\Core\Src\main.d .\..\Core\Src\main.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\Core\Src\main.c", line 102: Error:  #20: identifier "htim2" is undefined
+    HAL_TIM_Base_Start_IT(&htim2);
+                           ^
+.\..\Core\Src\main.c: 0 warnings, 1 error
+
+[2026-03-31 21:21:35]	[info] incremental build: 5 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\main.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\tim.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-03-31 21:21:37]	link failed !, exit code: 1
+   at unify_builder.Program.Main(String[] args_)
+---
+Error: L6218E: Undefined symbol htim1 (referred from user_task.o).
+Not enough information to list image symbols.
+Finished: 1 information, 0 warning and 1 error messages.
+
+
+[2026-03-31 21:22:01]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 21:22:01]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 200: Error:  #20: identifier "htim1" is undefined
+  				HAL_TIM_PWM_Start(&htim1,TIM_CHANNEL_1);
+  				                   ^
+.\..\USER\user_task.c: 0 warnings, 1 error
+
+[2026-03-31 21:22:15]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 21:22:16]	[done]
+	build successfully !
+
+[2026-03-31 21:23:11]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 21:23:13]	[done]
+	build successfully !
+
+[2026-03-31 21:28:29]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 21:28:30]	[done]
+	build successfully !
+
+[2026-03-31 21:35:13]	[info] incremental build: 3 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\gpio.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-03-31 21:35:14]	[done]
+	build successfully !
+
+[2026-03-31 21:38:08]	[done]
+	build successfully !
+
+[2026-03-31 21:43:59]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\gpio.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-03-31 21:44:00]	[done]
+	build successfully !
+
+[2026-03-31 21:46:30]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 21:46:31]	[done]
+	build successfully !
+
+[2026-03-31 21:48:39]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 21:48:39]	[done]
+	build successfully !
+
+[2026-03-31 21:51:31]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\gpio.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-03-31 21:51:32]	[done]
+	build successfully !
+
+[2026-03-31 21:53:24]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 21:53:25]	[done]
+	build successfully !
+
+[2026-03-31 22:00:51]	[done]
+	build successfully !
+
+[2026-03-31 22:02:07]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 22:02:08]	[done]
+	build successfully !
+
+[2026-03-31 22:04:14]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 22:04:15]	[done]
+	build successfully !
+
+[2026-03-31 22:08:55]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 22:08:56]	[done]
+	build successfully !
+
+[2026-03-31 22:12:07]	[info] incremental build: 3 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-03-31 22:12:08]	[done]
+	build successfully !
+
+[2026-03-31 22:14:11]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 22:14:12]	[done]
+	build successfully !
+
+[2026-03-31 22:18:05]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-03-31 22:18:06]	[done]
+	build successfully !
+
+[2026-03-31 22:25:26]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-03-31 22:25:26]	[done]
+	build successfully !
+
+[2026-04-01 13:08:04]	[info] incremental build: 3 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:08:05]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\onenet.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\onenet.d .\..\USER\onenet.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\onenet.c", line 253: Error:  #20: identifier "htim3" is undefined
+  						HAL_TIM_PWM_Start(&htim3,TIM_CHANNEL_1);
+  						                   ^
+.\..\USER\onenet.c: 0 warnings, 1 error
+
+[2026-04-01 13:08:36]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:08:37]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 284: Error:  #29: expected an expression
+  			:
+  			^
+".\..\USER\user_task.c", line 285: Error:  #65: expected a ";"
+  		}
+  		^
+.\..\USER\user_task.c: 0 warnings, 2 errors
+
+[2026-04-01 13:09:02]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:09:04]	[done]
+	build successfully !
+
+[2026-04-01 13:12:27]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-04-01 13:12:28]	[done]
+	build successfully !
+
+[2026-04-01 13:30:48]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:30:48]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\onenet.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\onenet.d .\..\USER\onenet.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\onenet.c", line 256: Error:  #140: too many arguments in function call
+  						pump(0,1);
+  						     ^
+".\..\USER\onenet.c", line 266: Error:  #140: too many arguments in function call
+  						pump(0,0);
+  						     ^
+.\..\USER\onenet.c: 0 warnings, 2 errors
+
+[2026-04-01 13:31:29]	[info] incremental build: 3 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': dependence 'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\..\USER\user_task.h' has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:31:31]	[done]
+	build successfully !
+
+[2026-04-01 13:34:14]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-04-01 13:34:15]	[done]
+	build successfully !
+
+[2026-04-01 13:38:01]	[info] incremental build: 3 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': dependence 'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\..\USER\user_task.h' has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:38:02]	[done]
+	build successfully !
+
+[2026-04-01 13:51:40]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:51:41]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 268: Error:  #65: expected a ";"
+  		uint8_t data_out[4] = {temp,hum,n,ph};
+  		^
+".\..\USER\user_task.c", line 270: Error:  #20: identifier "data_out" is undefined
+  		osMessageQueuePut(myQueue03Handle,data_out,0,0);
+  		                                  ^
+".\..\USER\user_task.c", line 264: Warning:  #177-D: variable "temp"  was declared but never referenced
+  		uint8_t temp = (data[3] * 225 + data[4])/10;
+  		        ^
+".\..\USER\user_task.c", line 267: Warning:  #177-D: variable "ph"  was declared but never referenced
+  		uint8_t ph = (data[17] + data[18])/10
+  		        ^
+.\..\USER\user_task.c: 2 warnings, 2 errors
+
+[2026-04-01 13:52:06]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:52:07]	[done]
+	build successfully !
+
+[2026-04-01 13:52:59]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:53:00]	[done]
+	build successfully !
+
+[2026-04-01 13:53:31]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:53:32]	[done]
+	build successfully !
+
+[2026-04-01 13:58:17]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\font.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 13:58:17]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 44, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:00:22]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:00:22]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 44, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:00:48]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:00:49]	[done]
+	build successfully !
+
+[2026-04-01 14:02:50]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:02:50]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 44, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:03:34]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:03:34]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 44, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(16, 44, "�����", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(16, 44, "�����", &font16x16, OLED_COLOR_NORMAL);
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:04:11]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:04:11]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 44, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(16, 44, "��", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(16, 44, "��", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 103: Error:  #8: missing closing quote
+  			OLED_PrintString(16, 44, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                         ^
+".\..\USER\user_task.c", line 106: Warning:  #12-D: parsing restarts here after previous syntax error
+  			OLED_PrintString(45, 44, c2, &font16x16, OLED_COLOR_NORMAL);
+  			                                                           ^
+.\..\USER\user_task.c: 1 warning, 4 errors
+
+[2026-04-01 14:04:31]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:04:31]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 44, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:04:52]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:04:53]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 44, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(45, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:06:12]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:06:12]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 40, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:06:56]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\font.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:06:56]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 40, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:07:13]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:07:13]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 40, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:09:29]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:09:30]	[done]
+	build successfully !
+
+[2026-04-01 14:09:58]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:09:58]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 40, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 104: Error:  #165: too few arguments in function call
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 104: Error:  #18: expected a ")"
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:10:24]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:10:24]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 20, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 104: Error:  #165: too few arguments in function call
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 104: Error:  #18: expected a ")"
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:10:37]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:10:37]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 20, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 104: Error:  #165: too few arguments in function call
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 104: Error:  #18: expected a ")"
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:10:53]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:10:54]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 20, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 104: Error:  #165: too few arguments in function call
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 104: Error:  #18: expected a ")"
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:11:00]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:11:01]	[done]
+	build successfully !
+
+[2026-04-01 14:11:15]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:11:16]	[done]
+	build successfully !
+
+[2026-04-01 14:12:06]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:12:07]	[done]
+	build successfully !
+
+[2026-04-01 14:15:20]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': source file has been changed.
+
+[2026-04-01 14:15:20]	[done]
+	build successfully !
+
+[2026-04-01 14:15:52]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': source file has been changed.
+
+[2026-04-01 14:15:52]	[done]
+	build successfully !
+
+[2026-04-01 14:17:40]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:17:41]	[done]
+	build successfully !
+
+[2026-04-01 14:18:46]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': source file has been changed.
+
+[2026-04-01 14:18:46]	[done]
+	build successfully !
+
+[2026-04-01 14:18:55]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': source file has been changed.
+
+[2026-04-01 14:18:56]	[done]
+	build successfully !
+
+[2026-04-01 14:19:49]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:19:50]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 103: Error:  #8: missing closing quote
+  			OLED_PrintString(0, 40, "�������", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 104: Error:  #165: too few arguments in function call
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 104: Error:  #18: expected a ")"
+  			OLED_PrintString(90, 0, "PH", &font16x16, OLED_COLOR_NORMAL);
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:20:00]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:20:01]	[done]
+	build successfully !
+
+[2026-04-01 14:20:19]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:20:20]	[done]
+	build successfully !
+
+[2026-04-01 14:21:08]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:21:08]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 105: Error:  #8: missing closing quote
+  			OLED_PrintString(50, 0, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 106: Error:  #165: too few arguments in function call
+  			OLED_PrintString(35, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+".\..\USER\user_task.c", line 106: Error:  #18: expected a ")"
+  			OLED_PrintString(35, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:21:19]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:21:20]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 105: Error:  #8: missing closing quote
+  			OLED_PrintString(60, 0, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 106: Error:  #165: too few arguments in function call
+  			OLED_PrintString(35, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+".\..\USER\user_task.c", line 106: Error:  #18: expected a ")"
+  			OLED_PrintString(35, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:21:48]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\font.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:21:48]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 105: Error:  #8: missing closing quote
+  			OLED_PrintString(60, 0, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                        ^
+".\..\USER\user_task.c", line 106: Error:  #165: too few arguments in function call
+  			OLED_PrintString(35, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+".\..\USER\user_task.c", line 106: Error:  #18: expected a ")"
+  			OLED_PrintString(35, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 14:28:03]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:28:04]	[done]
+	build successfully !
+
+[2026-04-01 14:29:38]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:29:39]	[done]
+	build successfully !
+
+[2026-04-01 14:31:10]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:31:11]	[done]
+	build successfully !
+
+[2026-04-01 14:31:29]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:31:30]	[done]
+	build successfully !
+
+[2026-04-01 14:32:10]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:32:10]	[done]
+	build successfully !
+
+[2026-04-01 14:32:29]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:32:29]	[done]
+	build successfully !
+
+[2026-04-01 14:32:52]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:32:52]	[done]
+	build successfully !
+
+[2026-04-01 14:33:54]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 14:33:54]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 105: Error:  #8: missing closing quote
+  			OLED_PrintString(70, 20, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                         ^
+".\..\USER\user_task.c", line 106: Error:  #165: too few arguments in function call
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 106: Error:  #18: expected a ")"
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 106: Error:  #8: missing closing quote
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                         ^
+".\..\USER\user_task.c", line 109: Warning:  #12-D: parsing restarts here after previous syntax error
+  			OLED_PrintString(45, 44, c2, &font16x16, OLED_COLOR_NORMAL);
+  			                                                           ^
+.\..\USER\user_task.c: 1 warning, 4 errors
+
+[2026-04-01 16:58:50]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 16:58:50]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 101: Error:  #8: missing closing quote
+  			OLED_PrintString(70, 20, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                         ^
+".\..\USER\user_task.c", line 102: Error:  #165: too few arguments in function call
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 102: Error:  #18: expected a ")"
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                         ^
+".\..\USER\user_task.c", line 105: Warning:  #12-D: parsing restarts here after previous syntax error
+  			OLED_PrintString(45, 44, c2, &font16x16, OLED_COLOR_NORMAL);
+  			                                                           ^
+.\..\USER\user_task.c: 1 warning, 4 errors
+
+[2026-04-01 16:58:57]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 16:58:57]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 101: Error:  #8: missing closing quote
+  			OLED_PrintString(70, 20, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                         ^
+".\..\USER\user_task.c", line 102: Error:  #165: too few arguments in function call
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 102: Error:  #18: expected a ")"
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			^
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                         ^
+".\..\USER\user_task.c", line 105: Warning:  #12-D: parsing restarts here after previous syntax error
+  			OLED_PrintString(45, 44, c2, &font16x16, OLED_COLOR_NORMAL);
+  			                                                           ^
+.\..\USER\user_task.c: 1 warning, 4 errors
+
+[2026-04-01 16:59:18]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 16:59:18]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" -D"STM32F10X_MD" --cpu Cortex-M3 --li --c99 -D__MICROLIB -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 102: Error:  #8: missing closing quote
+  			OLED_PrintString(70, 40, "��", &font16x16, OLED_COLOR_NORMAL);
+  			                         ^
+".\..\USER\user_task.c", line 103: Error:  #165: too few arguments in function call
+  			OLED_PrintString(35, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+".\..\USER\user_task.c", line 103: Error:  #18: expected a ")"
+  			OLED_PrintString(35, 0, c0, &font16x16, OLED_COLOR_NORMAL); // ������������������������������
+  			^
+.\..\USER\user_task.c: 0 warnings, 3 errors
+
+[2026-04-01 16:59:25]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 16:59:27]	[done]
+	build successfully !
+
+[2026-04-01 17:02:16]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 17:02:17]	[done]
+	build successfully !
+
+[2026-04-01 17:05:03]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 17:05:04]	[done]
+	build successfully !
+
+[2026-04-01 17:27:01]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 17:27:02]	[done]
+	build successfully !
+
+[2026-04-01 17:27:15]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 17:27:16]	[done]
+	build successfully !
+
+[2026-04-01 17:35:01]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+
+[2026-04-01 17:35:02]	[done]
+	build successfully !
+
+[2026-04-01 17:39:17]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 17:39:18]	[done]
+	build successfully !
+
+[2026-04-01 18:08:49]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 18:08:52]	[done]
+	build successfully !
+
+[2026-04-01 20:40:32]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 20:40:34]	[done]
+	build successfully !
+
+[2026-04-01 20:42:10]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 20:42:11]	[done]
+	build successfully !
+
+[2026-04-01 20:42:22]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 20:42:23]	[done]
+	build successfully !
+
+[2026-04-01 20:43:26]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 20:43:27]	[done]
+	build successfully !
+
+[2026-04-01 20:46:40]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 20:46:41]	[done]
+	build successfully !
+
+[2026-04-01 20:48:13]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 20:48:14]	[done]
+	build successfully !
+
+[2026-04-01 20:50:10]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-01 20:50:11]	[done]
+	build successfully !
+
+[2026-04-01 20:53:44]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-04-01 20:53:45]	[done]
+	build successfully !
+
