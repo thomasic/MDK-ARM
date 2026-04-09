@@ -17,5 +17,4 @@ version: "2.1"
 options:
     ked:
         files: {}
-        virtualPathFiles:
-            <virtual_root>/Application/User/Core/tim.c: ""
+        virtualPathFiles: {}

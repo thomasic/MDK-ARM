@@ -1359,3 +1359,134 @@ These source files will be recompiled
 [2026-04-01 20:53:45]	[done]
 	build successfully !
 
+[2026-04-06 13:20:06]	[info] incremental build: 44 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\dma.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\freertos.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\gpio.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\i2c.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\main.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\stm32f1xx_hal_msp.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\stm32f1xx_hal_timebase_tim.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\stm32f1xx_it.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\system_stm32f1xx.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\tim.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\usart.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_cortex.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_dma.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_exti.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_flash_ex.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_gpio_ex.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_i2c.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_pwr.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_rcc_ex.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_tim.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_tim_ex.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Drivers\STM32F1xx_HAL_Driver\Src\stm32f1xx_hal_uart.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\croutine.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\event_groups.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\list.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\portable\MemMang\heap_4.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM3\port.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\queue.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\stream_buffer.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\tasks.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\Middlewares\Third_Party\FreeRTOS\Source\timers.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\MqttKit.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\cJSON.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\esp8266.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\font.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\oled.c': compiler options has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\onenet.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': compiler options has been changed.
+
+[2026-04-06 13:20:10]	[done]
+	build successfully !
+
+[2026-04-08 15:43:52]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\i2c.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-04-08 15:43:53]	[done]
+	build successfully !
+
+[2026-04-08 16:15:13]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-08 16:15:13]	[done]
+	build successfully !
+
+[2026-04-09 20:06:05]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-09 20:06:06]	[done]
+	build successfully !
+
+[2026-04-09 20:10:00]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-09 20:10:00]	[done]
+	build successfully !
+
+[2026-04-09 20:15:43]	[info] incremental build: 2 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\Core\Src\gpio.c': source file has been changed.
+'c:\Users\Thomas\Desktop\物联网\ked\MDK-ARM\startup_stm32f103xb.s': source file has been changed.
+
+[2026-04-09 20:15:43]	[done]
+	build successfully !
+
+[2026-04-09 20:21:34]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-09 20:21:34]	compilation failed at : "c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c", exit code: 1
+command: 
+  "D:\Program Files\Keil5\ARM\ARMCC\bin\armcc.exe" -c --apcs=interwork -I. -I../Core/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc -I../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3 -I../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I../Drivers/CMSIS/Include -I../USER -I.cmsis/include -IRTE/_ked -D"USE_HAL_DRIVER" -D"STM32F103xB" --cpu Cortex-M3 --li --c99 -O3 --split_sections --diag_suppress=1 --diag_suppress=1295 -g -o .\build\ked\.obj\__\USER\user_task.o --no_depend_system_headers --depend .\build\ked\.obj\__\USER\user_task.d .\..\USER\user_task.c
+   at unify_builder.Program.Main(String[] args_)
+---
+".\..\USER\user_task.c", line 149: Warning:  #223-D: function "pump" declared implicitly
+  		pump(0,1);
+  		^
+".\..\USER\user_task.c", line 155: Warning:  #223-D: function "pump" declared implicitly
+  		pump(0,0);
+  		^
+".\..\USER\user_task.c", line 161: Warning:  #223-D: function "pump" declared implicitly
+  		pump(1,1);
+  		^
+".\..\USER\user_task.c", line 167: Warning:  #223-D: function "pump" declared implicitly
+  		pump(1,0);
+  		^
+".\..\USER\user_task.c", line 146: Warning:  #177-D: variable "button_num"  was declared but never referenced
+  	uint8_t button_num = 0;	
+  	        ^
+".\..\USER\user_task.c", line 197: Error:  #159: declaration is incompatible with previous "pump"  (declared at line 149)
+  void pump(uint8_t pump,uint8_t state)
+       ^
+.\..\USER\user_task.c: 5 warnings, 1 error
+
+[2026-04-09 20:22:40]	[info] incremental build: 1 source files changed
+These source files will be recompiled
+---
+'c:\Users\Thomas\Desktop\物联网\ked\USER\user_task.c': source file has been changed.
+
+[2026-04-09 20:22:41]	[done]
+	build successfully !
+

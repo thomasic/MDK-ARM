@@ -1,7 +1,10 @@
 >>> cc
 
-
+".\..\USER\user_task.c", line 146: Warning:  #177-D: variable "button_num"  was declared but never referenced
+  	uint8_t button_num = 0;	
+  	        ^
+.\..\USER\user_task.c: 1 warning, 0 errors
 
 >>> ld
 
-Program Size: Code=33116 RO-data=3180 RW-data=276 ZI-data=12324  
+Program Size: Code=39696 RO-data=3736 RW-data=264 ZI-data=12416  

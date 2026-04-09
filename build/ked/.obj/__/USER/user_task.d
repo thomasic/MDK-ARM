@@ -45,3 +45,4 @@
 .\build\ked\.obj\__\USER\user_task.o: .\..\USER\esp8266.h
 .\build\ked\.obj\__\USER\user_task.o: .\..\USER\onenet.h
 .\build\ked\.obj\__\USER\user_task.o: ../Core/Inc/usart.h
+.\build\ked\.obj\__\USER\user_task.o: .\..\USER\user_task.h

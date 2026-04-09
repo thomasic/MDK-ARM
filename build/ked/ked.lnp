@@ -1,4 +1,4 @@
---cpu Cortex-M3 --library_type=microlib --scatter c:/Users/Thomas/Desktop/物联网/ked/MDK-ARM/build/ked/ked.sct --strict --summary_stderr --info summarysizes --map --xref --callgraph --symbols --info sizes --info totals --info unused --info veneers
+--cpu Cortex-M3 --scatter c:/Users/Thomas/Desktop/物联网/ked/MDK-ARM/build/ked/ked.sct --strict --summary_stderr --info summarysizes --map --xref --callgraph --symbols --info sizes --info totals --info unused --info veneers
 --list .\build\ked\ked.map
 .\build\ked\.obj\__\Core\Src\dma.o
 .\build\ked\.obj\__\Core\Src\freertos.o
